@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Plus+Jakarta+Sans:wght@300..800&family=Space+Grotesk:wght@400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-space-dark: #03040c;
+  --color-space-card: #0b0c1e;
+  --color-space-light: #161836;
+}
+
+/* Custom glow effects for space presentation */
+.glow-sun {
+  filter: drop-shadow(0 0 30px rgba(253, 186, 116, 0.7));
+}
+
+.glow-mercury {
+  filter: drop-shadow(0 0 10px rgba(156, 163, 175, 0.4));
+}
+
+.glow-venus {
+  filter: drop-shadow(0 0 15px rgba(251, 191, 36, 0.5));
+}
+
+.glow-earth {
+  filter: drop-shadow(0 0 15px rgba(59, 130, 246, 0.5));
+}
+
+.glow-mars {
+  filter: drop-shadow(0 0 12px rgba(239, 68, 68, 0.5));
+}
+
+.glow-jupiter {
+  filter: drop-shadow(0 0 25px rgba(217, 119, 6, 0.4));
+}
+
+.glow-saturn {
+  filter: drop-shadow(0 0 20px rgba(245, 158, 11, 0.4));
+}
+
+.glow-uranus {
+  filter: drop-shadow(0 0 18px rgba(34, 211, 238, 0.4));
+}
+
+.glow-neptune {
+  filter: drop-shadow(0 0 18px rgba(63, 131, 248, 0.4));
+}
+
+.glow-pluto {
+  filter: drop-shadow(0 0 8px rgba(139, 92, 246, 0.3));
+}
+
+.glow-star {
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.8));
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 4, 12, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.5);
+}
+
+/* Keyframes for soft rotation */
+@keyframes orbitsin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin 60s linear infinite;
+}
+
+.animate-spin-reverse-slow {
+  animation: spin 90s linear infinite reverse;
+}

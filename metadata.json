@@ -1,0 +1,6 @@
+{
+  "name": "Tata Surya Interaktif",
+  "description": "Media pembelajaran tata surya yang mudah dipahami, interaktif, dan bergerak sesuai orbit untuk anak-anak, didukung oleh Asisten Robot AI Sederhana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
